@@ -1,14 +1,8 @@
-class Solution(object):
-    def containsDuplicate(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: bool
-        """
-        numbers=set()
+class Solution:
+    def containsDuplicate(self, nums: list[int]) -> bool:
+        seen=set()
         for i in nums:
-            if i in numbers:
-                return True
-            else:
-                numbers.add(i)
+            if i in seen:
+                return True 
+            seen.add(i)
         return False
-        
