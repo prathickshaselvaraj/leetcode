@@ -13,10 +13,7 @@ class NumArray(object):
         :type right: int
         :rtype: int
         """
-        total=0
-        for i in range(left, right+1):
-            total+=self.nums[i]
-        return total
+        return sum(self.nums[left:right+1])
 
 
 # Your NumArray object will be instantiated and called as such:
