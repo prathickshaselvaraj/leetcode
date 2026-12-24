@@ -4,6 +4,7 @@ class Solution:
         if len(words)!=len(pattern):
             return False
         picks={}
+        seen={}
         for i in range(len(pattern)):
             char=pattern[i]
             word=words[i]
@@ -12,7 +13,8 @@ class Solution:
                     continue
                 return False
             else:
-                if word in picks.values():
+                if word in seen:
                     return False
                 picks[char]=word
+                seen[word]=char
         return True
