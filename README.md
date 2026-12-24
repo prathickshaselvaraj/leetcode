@@ -25,6 +25,7 @@
 | [0268-missing-number](https://github.com/prathickshaselvaraj/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/prathickshaselvaraj/leetcode/tree/master/0283-move-zeroes) |
 | [0289-game-of-life](https://github.com/prathickshaselvaraj/leetcode/tree/master/0289-game-of-life) |
+| [0303-range-sum-query-immutable](https://github.com/prathickshaselvaraj/leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/prathickshaselvaraj/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/prathickshaselvaraj/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0495-teemo-attacking](https://github.com/prathickshaselvaraj/leetcode/tree/master/0495-teemo-attacking) |
@@ -185,6 +186,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/prathickshaselvaraj/leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/prathickshaselvaraj/leetcode/tree/master/0724-find-pivot-index) |
 | [1248-count-number-of-nice-subarrays](https://github.com/prathickshaselvaraj/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1314-matrix-block-sum](https://github.com/prathickshaselvaraj/leetcode/tree/master/1314-matrix-block-sum) |
@@ -267,4 +269,8 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/prathickshaselvaraj/leetcode/tree/master/0098-validate-binary-search-tree) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/prathickshaselvaraj/leetcode/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
