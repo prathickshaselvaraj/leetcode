@@ -92,6 +92,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/prathickshaselvaraj/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prathickshaselvaraj/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/prathickshaselvaraj/leetcode/tree/master/1512-number-of-good-pairs) |
+| [3492-maximum-containers-on-a-ship](https://github.com/prathickshaselvaraj/leetcode/tree/master/3492-maximum-containers-on-a-ship) |
 ## Recursion
 |  |
 | ------- |
