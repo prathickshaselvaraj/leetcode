@@ -84,6 +84,7 @@
 | [0007-reverse-integer](https://github.com/prathickshaselvaraj/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/prathickshaselvaraj/leetcode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/prathickshaselvaraj/leetcode/tree/master/0012-integer-to-roman) |
+| [0070-climbing-stairs](https://github.com/prathickshaselvaraj/leetcode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/prathickshaselvaraj/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/prathickshaselvaraj/leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/prathickshaselvaraj/leetcode/tree/master/0268-missing-number) |
@@ -159,6 +160,7 @@
 | [0005-longest-palindromic-substring](https://github.com/prathickshaselvaraj/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/prathickshaselvaraj/leetcode/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/prathickshaselvaraj/leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/prathickshaselvaraj/leetcode/tree/master/0070-climbing-stairs) |
 ## Greedy
 |  |
 | ------- |
@@ -279,4 +281,8 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/prathickshaselvaraj/leetcode/tree/master/0303-range-sum-query-immutable) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/prathickshaselvaraj/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
